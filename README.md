@@ -1,4 +1,4 @@
-Clinical Trial Performance Dashboard
+**Clinical Trial Performance Dashboard**
 
  Project Overview
 Developed a Clinical Trial Performance Dashboard using Microsoft Excel 365 to monitor and analyze clinical research operations.
