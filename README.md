@@ -12,7 +12,9 @@ An interactive clinical trial performance dashboard developed using **Microsoft 
 - Evaluate monitoring visit completion.
 - Support clinical trial performance monitoring through KPIs.
 
-## Dashboard Features
+## Dashboard Features 
+![Clinical Trial Performance Dashboard](KPI_clinical-trial-dashboard-preview.png.png)
+![Clinical Trial Performance Dashboard](clinical-trial-dashboard-preview.png.png)
 
 ### 1. Patient Recruitment Analysis
 - Site-wise patient recruitment.
