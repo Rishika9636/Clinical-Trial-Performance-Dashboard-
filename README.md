@@ -1,33 +1,71 @@
-**Clinical Trial Performance Dashboard**
+# Clinical Trial Performance Dashboard
 
- Project Overview
-Developed a Clinical Trial Performance Dashboard using Microsoft Excel 365 to monitor and analyze clinical research operations.
+## Project Overview
+
+An interactive clinical trial performance dashboard developed using **Microsoft Excel 365** to analyse patient recruitment, adverse events, study progress and clinical site performance.
 
 ## Project Objectives
-- Analyze patient recruitment and screening outcomes.
-- Monitor adverse events by severity.
+
+- Monitor patient recruitment and screening performance.
+- Analyse adverse events by severity.
 - Track patient study status.
-- Evaluate clinical site performance.
-- Monitor clinical trial visit completion and overdue visits.
+- Evaluate monitoring visit completion.
+- Support clinical trial performance monitoring through KPIs.
 
-## Tools Used
+## Dashboard Features
+
+### 1. Patient Recruitment Analysis
+- Site-wise patient recruitment.
+- Enrolled patients and screen failures.
+- Excludes withdrawn patients from the recruitment comparison.
+
+### 2. Adverse Event Analysis
+- Categorisation of adverse events by severity.
+- Mild, moderate and severe adverse event analysis.
+
+### 3. Study Status Analysis
+- Completed
+- In Progress
+- Not Enrolled
+- Discontinued
+
+### 4. Monitoring Visit Analysis
+- Completed visits
+- Overdue visits
+- Scheduled visits
+
+## Tools & Technologies
+
 - Microsoft Excel 365
-- PivotTables and PivotCharts
-- Excel Tables
-- Data Model and Relationships
-- Slicers
-- Excel formulas and KPI analysis
+- PivotTables
+- PivotCharts
+- Interactive Slicers
+- Excel Data Model
+- Data Analysis and Visualisation
 
-## Key Performance Indicators
-- Total screened patients
-- Total enrolled patients
-- Screen failure rate
-- Enrollment rate
-- Patient completion rate
-- Adverse event count
-- Overdue monitoring visits
+## Interactive Features
 
-## Skills Demonstrated
-Clinical trial data management, data cleaning, data analysis, dashboard development, KPI monitoring, and Excel reporting.
+The dashboard includes slicers for:
+- Region
+- Site Name
+- Study Status
+- Adverse Event Severity
+- Visit Type
 
-**Note:** This project uses a synthetic dataset for educational and portfolio purposes.
+## Key Learning Outcomes
+
+- Clinical trial data organisation and analysis.
+- Patient recruitment and study status monitoring.
+- Adverse event data analysis.
+- Site performance evaluation.
+- Interactive dashboard development and KPI reporting.
+
+## Project Purpose
+
+This project demonstrates the application of data analytics and visualisation techniques to clinical trial operations and performance monitoring.
+
+---
+
+**Developed by:** Rishika Singh  
+**Domain:** Clinical Research & Healthcare Data Analytics  
+**Tool:** Microsoft Excel 365 with AI
